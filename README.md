@@ -1,6 +1,8 @@
-# OnlyArchitects.art
-
-A community platform for architects to connect, share ideas, and build meaningful professional relationships.
+<div align="center">
+  <img src="favicon.png" alt="OnlyArchitects.art logo" width="96" />
+  <h1>OnlyArchitects.art</h1>
+  <p><strong>A community platform for architects to connect, share ideas, and build meaningful professional relationships.</strong></p>
+</div>
 
 ## 🌐 Live Site
 [https://onlyarchitects.art](https://onlyarchitects.art)
