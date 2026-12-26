@@ -95,6 +95,10 @@ There is no `package.json` or CI test job in this repository.
 - Font Awesome, Google Fonts, and the analytics script are third-party/CDN requests. The page still renders without them, but icons or the Doto typeface may fall back.
 - The test script hard-codes `http://localhost:8080` and writes screenshots into the ignored `test-screenshots/` folder.
 
+## Contributing
+
+This is a small community site, but fixes and suggestions are welcome: open an issue or a pull request. Run `node test-fit-finish.js` against a local server before submitting markup changes.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
